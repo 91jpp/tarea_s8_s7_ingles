@@ -1,0 +1,12 @@
+# Private academic source material — never published with the site
+INGL1010_A7y8.pdf
+pajaro_jeremias_mapgame.docx
+*.pdf
+*.docx
+
+# Local tooling metadata
+.atl/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
